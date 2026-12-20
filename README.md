@@ -6,7 +6,7 @@ I am a full-stack developer and Information Technology Diploma graduate at Richf
 
 I was named the **Top Academic Achieving Student** in a cohort of more than 180 students and have led cross-functional teams to distinction-level results. I am passionate about building useful digital products, continuous learning, and creating technology that delivers measurable value for businesses and communities.
 
-- 🎓 Completing my Diploma in Information Technology in December 2026
+- 🎓 Diploma in Information Technology Graduate 2026
 - 🏆 Top Academic Achieving Student in a cohort of 180+ students
 - 👥 Led a 16-member cross-functional final-year project team
 - 🚀 Built and deployed production systems for live small-business clients
